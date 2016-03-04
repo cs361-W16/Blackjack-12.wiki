@@ -20,8 +20,8 @@ As a user I want to stay, so i can feel safe and not go over 21
 **Confirmation**: Check that the user can stay and that they can't continue to gain cards or add score
 ____________________________________________________________________________________________________________
 **Card**:
-As a user I want to stay, so i can feel safe and not go over 21
+As a user I need a page to play/see the game
 
-**Conversation**: User should have the choice to choose to stay at their score
+**Conversation**: User needs to have a page to view and play the game
 
-**Confirmation**: Check that the user can stay and that they can't continue to gain cards or add score
+**Confirmation**: When user refresh link or redirect the URL there will be a functional page
